@@ -1,0 +1,52 @@
+.become-author-section {
+    max-width: 1280px;
+    height: 556px;
+    margin: 90px auto;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+}
+
+.become-author-text {
+    max-width: 624px;
+}
+
+.become-author-text-heading {
+    margin-bottom: 16px;
+    font-family: var(--font-russo-one);
+    font-weight: 400;
+    font-size: 60px;
+    line-height: 100%;
+    letter-spacing: 0;
+    vertical-align: middle;
+    color: var(--custom-color-black);
+}
+
+.become-author-text-p1 {
+    margin-bottom: 16px;
+    font-family: var(--font-russo-one);
+    font-weight: 400;
+    font-size: 20px;
+    line-height: 100%;
+    letter-spacing: 0;
+    vertical-align: middle;
+    color: var(--custom-color-black);
+}
+
+.become-author-text-p2 {
+    margin-bottom: 32px;
+    font-family: var(--font-size);
+    font-weight: 400;
+    font-size: 20px;
+    line-height: 30px;
+    letter-spacing: 0;
+    color: var(--custom-color-black);
+}
+
+.become-author-text-p2-span {
+    font-family: var(--font-muller);
+    font-weight: 700;
+    font-size: 20px;
+    line-height: 30px;
+    letter-spacing: 0;
+    color: var(--custom-color-black);
+}
