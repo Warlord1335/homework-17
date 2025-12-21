@@ -2,13 +2,17 @@
     max-width: 1920px;
     height: 391px;
     background-color: var(--color-custom-red);
+}
+
+.newsletter-form-container {
+    max-width: 1280px;
     display: flex;
     flex-direction: row;
+    margin-inline: auto;
 }
 
 .newsletter-form-section-form-container {
-    max-width: 500px;
-    margin-left: 320px;
+    max-width: 492px;
     display: flex;
     flex-direction: column;
 }
@@ -86,8 +90,5 @@
 
 .newsletter-form-section-sticker {
     max-width: 788px;
-    width: 100%;
     height: 391px;
-    background-image: url("../img/newsletter/newsletter_hands_sticker.svg");
-    background-repeat: no-repeat;
 }

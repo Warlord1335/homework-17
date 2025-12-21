@@ -7,6 +7,8 @@
     --color-aquamarine: #46f4db;
     --color-light-gray: #EDEDF2;
     --color-middle-gray: #95959D;
+    --color-dark-gray: #717178;
+    --color-deep-gray: #37373E;
 }
 
 @font-face {
